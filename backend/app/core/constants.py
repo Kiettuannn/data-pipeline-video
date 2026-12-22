@@ -1,0 +1,2 @@
+DAG_CRAWL_VIDEOS = "crawl_videos"
+HTTP_TIMEOUT_SECONDS = 10.0
